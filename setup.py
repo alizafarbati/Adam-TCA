@@ -1,7 +1,7 @@
 """Setup script for Adam-TCA optimizer."""
 
 import os
-from setuptools import setup, find_packages
+from setuptools import setup
 
 
 def read_readme() -> str:
@@ -24,9 +24,8 @@ setup(
     long_description_content_type="text/markdown",
     author="Ali Zafar",
     author_email="alizafar780@example.com",
-    url="https://github.com/AliZafar780/Adam-TCA",
-    license="Apache 2.0",
-    packages=find_packages(include=["adam_tca", "adam_tca.*"]),
+    url="https://github.com/alizafarbati/Adam-TCA",
+    license="Apache-2.0",
     py_modules=["adam_tca"],
     python_requires=">=3.8",
     install_requires=[
@@ -43,7 +42,6 @@ setup(
         "Development Status :: 4 - Beta",
         "Intended Audience :: Science/Research",
         "Intended Audience :: Developers",
-        "License :: OSI Approved :: Apache Software License",
         "Programming Language :: Python :: 3",
         "Programming Language :: Python :: 3.8",
         "Programming Language :: Python :: 3.9",
