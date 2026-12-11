@@ -12,14 +12,17 @@ Demonstrates:
 
 from __future__ import annotations
 
-import math
+import os
 import sys
 import time
-from typing import Dict, List, Optional
+from typing import Dict, List
 
 import torch
 import torch.nn as nn
-from torch.utils.data import DataLoader, TensorDataset
+
+# Allow both `python examples/basic_usage.py` and `python -m examples.basic_usage`
+# to import the optimizer from the repository root without installing the package.
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from adam_tca import AdamTCA
 
