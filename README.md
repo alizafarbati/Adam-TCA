@@ -354,7 +354,7 @@ Adam-TCA/
 │   └── basic_usage.py             # 6 runnable demos
 └── tests/
     ├── __init__.py
-    └── test_optimizer.py          # 73 tests across 13 groups
+    └── test_optimizer.py          # 73 tests across 14 test classes
 ```
 
 ---
@@ -410,6 +410,7 @@ Coverage groups:
 | Clipping | Norm, value, both enabled, and disabled |
 | Warmup | Disabled, monotonic increase, convergence under warmup |
 | Weight decay | Effect relative to `weight_decay=0` |
+| Parameter groups | Per-group `lr`, `curvature_window`, `curvature_mode`, clipping and warmup |
 | Edge cases | Large models, empty parameter lists, sparse gradients, state round-trip |
 | Layers | Conv2d, Embedding, LSTM parameter sets |
 | Reproducibility | Identical results under a fixed seed |
